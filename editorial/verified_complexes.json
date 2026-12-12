@@ -44,5 +44,21 @@
     "evidenceUrl": "https://xn--hc0bz5m11b1ue95n2zf6zxvzd.com/resources/file/261019_광명 시티프라디움 에듀하임 모집공고_전문_정정.pdf",
     "evidence": "공식 최초 정정 모집공고: 공급규모 공동주택 지하 2층 지상 22층 6개동 총 426세대. 무순위 모집 물량 21세대와 구분. 단지 전체 500세대 미만으로 카드 제외.",
     "reviewedAt": "2026-11-07"
+  },
+  "2026910314-2026910314": {
+    "name": "천왕역 모아엘가 트레뷰(12차)",
+    "complexUnits": 440,
+    "sourceUrl": "https://xn--o39a51ut4bcye6zlnzaeep8ah72bb1o.net/data/gongo_mu.pdf",
+    "evidence": "사업주체 홈페이지 총 440세대, 공식 게시 2026.08.14. 무순위 공고 4쪽 총 440세대(토지등소유자129·임대171·일반분양140). 해당 PDF는 이전 차수로 현재 모집물량·자격 근거로 사용하지 않고 단지 총규모만 검증. 전체 500세대 미만.",
+    "reviewedAt": "2026-12-12",
+    "sourceSha256": "44b33185c73390833593177a7b74c6d60deb69477692b329d559064729ad40ba"
+  },
+  "2026000610-2026000610": {
+    "name": "남한산성입구역 한신더휴 아르크엘",
+    "complexUnits": 236,
+    "sourceUrl": "https://arc-thehue.com/pdf/notice_full.pdf",
+    "evidence": "사업주체 2026.12.11. 공식 모집공고 6쪽: 총 236세대(조합원95·보류지1 포함) 중 일반분양140세대. 전체 500세대 미만.",
+    "reviewedAt": "2026-12-12",
+    "sourceSha256": "bc907eda548aa26e6507325dc49ad4f4e54cd2bafb0ab4d0f9ae463ea264370a"
   }
 }
